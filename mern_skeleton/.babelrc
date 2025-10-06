@@ -1,0 +1,11 @@
+// mern-skeleton/.babelrc:
+{
+    "presets":[
+        ["@babel/preset-env",
+    {
+        "targets":{
+            "node": "current"
+        }
+    }]
+    ]
+}
